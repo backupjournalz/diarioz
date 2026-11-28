@@ -1,0 +1,5 @@
+Diario Trading Pro per iPhone - versione 7.0.0
+Impronta di sicurezza (Impostazioni > Sicurezza): 9f02 d40b 60ec bef6
+SHA-256 completo di index.html: 9f02d40b60ecbef61376264044829c11efa65631e7d24527a168a2c4e61e0941
+Carica TUTTI i file di questa cartella su GitHub Pages (vedi la guida nella chat).
+I dati restano sul telefono di chi usa l'app: in questi file non c'è nessun dato personale.
